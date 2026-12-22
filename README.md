@@ -62,3 +62,4 @@ Adopt the mix knob discipline from day one: keep it under 50 percent until you t
 Waves Maserati Hmx is a product of Waves Audio Ltd. All trademarks belong to their respective owners. The opinions above reflect one user's mixing experience on Windows 10 and 11 and are not vendor statements.
 
 <!-- m:c6bc4248c4 -->
+
